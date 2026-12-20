@@ -101,7 +101,7 @@ exports.handler = async (event) => {
             headers,
             body: JSON.stringify({
               success: true,
-              message: "You're on the waitlist! We'll email you when Frendi launches.",
+              message: "You're on the waitlist! We'll email you when Frendi launches on January 1, 2027.",
             }),
           });
         } else if (res.statusCode === 204) {
@@ -111,7 +111,7 @@ exports.handler = async (event) => {
             headers,
             body: JSON.stringify({
               success: true,
-              message: "You're on the waitlist! We'll email you when Frendi launches.",
+              message: "You're on the waitlist! We'll email you when Frendi launches on January 1, 2027.",
             }),
           });
         } else {
